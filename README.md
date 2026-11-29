@@ -16,6 +16,10 @@ HTML・CSS/JavaScriptの知識やプログラミングの技術を
 カテゴリー別の色分け
 ブラウザへのデータ保存
 
+##アプリ画面
+![Schedule Mate](Schedule-Mate.png)
+![Schedule Mate](Schedule-Mate2.png)
+
 ##使用技術
 -HTML
 -CSS
